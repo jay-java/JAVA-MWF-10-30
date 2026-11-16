@@ -38,7 +38,7 @@
 							</div>
 						</form>
 					</div>
-					  <h4 class="text-primary border-primary border-2 d-inline-block pb-2"><a href="#">Forgot Password ?</a></h4>
+					  <h4 class="text-primary border-primary border-2 d-inline-block pb-2"><a href="seller-forgot-password.jsp">Forgot Password ?</a></h4>
 				</div>
 			</div>
 		</div>

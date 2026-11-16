@@ -58,7 +58,7 @@
 				<div class="carousel-header-banner h-100">
 					<img src="img/header-img.jpg" class="img-fluid w-100 h-100"
 						style="object-fit: cover;" alt="Image">
-					<div class="carousel-banner-offer">
+					<div class="carousel-mbanner-offer">
 						<p class="bg-primary text-white rounded fs-5 py-2 px-4 mb-0 me-3">Save
 							$48.00</p>
 						<p class="text-primary fs-5 fw-bold mb-0">Special Offer</p>

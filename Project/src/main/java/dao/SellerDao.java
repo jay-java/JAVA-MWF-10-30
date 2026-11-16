@@ -118,4 +118,16 @@ public class SellerDao {
 			e.printStackTrace();
 		}
 	}
+	public static void newPassword(String email, String pass) {
+		try {
+			Connection conn = DatabaseConnection.createConnection();
+			String sql = "update seller set password=? where email=?";
+			PreparedStatement pst = conn.prepareStatement(sql);
+			pst.setString(1, pass);
+			pst.setString(2, email);
+			pst.executeUpdate();
+		} catch (Exception e) {
+			e.printStackTrace();
+		}
+	}
 }
