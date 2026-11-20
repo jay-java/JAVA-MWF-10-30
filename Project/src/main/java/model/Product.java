@@ -10,7 +10,7 @@ public class Product {
 	private String pimage;
 	private String pcategory;
 	private String pdesc;
-	private BigDecimal pprice;
+	private int pprice;
 
 	public String getPimage() {
 		return pimage;
@@ -60,11 +60,11 @@ public class Product {
 		this.pdesc = pdesc;
 	}
 
-	public BigDecimal getPprice() {
+	public int getPprice() {
 		return pprice;
 	}
 
-	public void setPprice(BigDecimal pprice) {
+	public void setPprice(int pprice) {
 		this.pprice = pprice;
 	}
 

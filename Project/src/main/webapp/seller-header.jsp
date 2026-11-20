@@ -127,8 +127,8 @@ if(session.getAttribute("user")!=null){
 								<a href="#" class="nav-link dropdown-toggle"
 									data-bs-toggle="dropdown">Product</a>
 								<div class="dropdown-menu m-0">
-									<a href="seller-createaccount.jsp" class="dropdown-item">Upload Product</a> 
-									<a href="seller-login.jsp" class="dropdown-item">Manage Product</a>
+									<a href="seller-upload-product.jsp" class="dropdown-item">Upload Product</a> 
+									<a href="seller-manage-product.jsp" class="dropdown-item">Manage Product</a>
 								</div>
 							</div>
 							<div class="nav-item dropdown">
