@@ -34,8 +34,8 @@
 								</div>
 								<div class="col-lg-12 col-xl-12">
 									<div class="form-floating">
-										<input type="text" name="pcategory" class="form-control" id="name"
-											placeholder="Your Name"> <label for="name">Product
+										<input type="text" name="pcategory" class="form-control"
+											id="name" placeholder="Your Name"> <label for="name">Product
 											Category</label>
 									</div>
 								</div>
@@ -49,8 +49,8 @@
 								</div>
 								<div class="col-lg-12 col-xl-12">
 									<div class="form-floating">
-										<input type="text" name="pdesc" class="form-control"
-											id="name" placeholder="Your Name"> <label for="name">Product
+										<input type="text" name="pdesc" class="form-control" id="name"
+											placeholder="Your Name"> <label for="name">Product
 											Description</label>
 									</div>
 								</div>
